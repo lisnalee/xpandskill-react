@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer components {
+  .primary-button {
+    @apply bg-orange-500 text-white font-medium px-6 py-2 rounded-lg hover:bg-amber-500 transition;
+  }
+  .secondary-button {
+    @apply bg-white text-orange-500 font-medium px-6 py-2 rounded-lg border border-orange-500 hover:bg-orange-50 transition;
+  }
+  .tag {
+    @apply bg-orange-100 text-orange-700 text-sm px-3 py-1 rounded-full inline-block;
+  }
+}
